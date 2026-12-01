@@ -1,0 +1,14 @@
+[package]
+name = "quant_forge"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "quant_forge"
+crate-type = ["cdylib"]
+
+[dependencies]
+pyo3 = { version = "0.23", features = ["extension-module"] }
+rayon = "1.10"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "time"] }
+reqwest = { version = "0.12", default-features = false, features = ["rustls-tls"] }
